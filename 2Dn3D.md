@@ -4,14 +4,6 @@
 
 ## 1.1 Square
 
-```mermaid
-flowchart TB
-    A["A"] --- B["B"]
-    A --- D["D"]
-    B --- C["C"]
-    D --- C
-```
-
 Let side = `a`, diagonal = `d`
 
 | Property | Formula |
@@ -33,14 +25,6 @@ Let side = `a`, diagonal = `d`
 
 ## 1.2 Rectangle
 
-```mermaid
-flowchart TB
-    A["A"] --- B["B"]
-    A --- D["D"]
-    B --- C["C"]
-    D --- C
-```
-
 Let length = `l`, breadth = `b`, diagonal = `d`
 
 | Property | Formula |
@@ -60,14 +44,6 @@ Let length = `l`, breadth = `b`, diagonal = `d`
 ---
 
 ## 1.3 Triangle
-
-```mermaid
-flowchart TB
-    A["A"] --- B["B"]
-    B --- C["C"]
-    C --- A
-    D["D: Foot of perpendicular"] -.-> B
-```
 
 Let sides = `a, b, c`, base = `b`, height = `h`
 
@@ -124,15 +100,6 @@ Multiples of these triplets are also valid.
 
 ## 1.4 Parallelogram
 
-```mermaid
-flowchart TB
-    A["A"] --- B["B"]
-    B --- C["C"]
-    C --- D["D"]
-    D --- A
-    E["Height h"] -.-> A
-```
-
 Let adjacent sides = `a, b`, height = `h`, angle = `θ`
 
 | Property | Formula |
@@ -152,15 +119,6 @@ Let adjacent sides = `a, b`, height = `h`, angle = `θ`
 ---
 
 ## 1.5 Trapezium
-
-```mermaid
-flowchart TB
-    A["A"] --- B["B"]
-    B --- C["C"]
-    C --- D["D"]
-    D --- A
-    E["Height h"] -.-> D
-```
 
 Let parallel sides = `a, b`, other sides = `c, d`, height = `h`
 
@@ -184,16 +142,6 @@ If non-parallel sides are equal:
 
 ## 1.6 Rhombus
 
-```mermaid
-flowchart TB
-    A["A"] --- B["B"]
-    B --- C["C"]
-    C --- D["D"]
-    D --- A
-    A --- C
-    B --- D
-```
-
 Let side = `a`, diagonals = `d₁, d₂`
 
 | Property | Formula |
@@ -211,13 +159,6 @@ Let side = `a`, diagonals = `d₁, d₂`
 ---
 
 ## 1.7 Circle
-
-```mermaid
-flowchart TB
-    A["Circle"] --- B["Centre O"]
-    B --- C["Radius r"]
-    B --- D["Diameter d"]
-```
 
 Let radius = `r`, diameter = `d`
 
@@ -544,53 +485,3 @@ For a cylindrical container:
 `Rise = Volume of object / πr²`
 
 ---
-
-# 5. Important Unit Conversions
-
-| Unit | Conversion |
-|---|---|
-| 1 metre | 100 centimetres |
-| 1 kilometre | 1000 metres |
-| 1 m² | 10,000 cm² |
-| 1 hectare | 10,000 m² |
-| 1 km² | 10,00,000 m² |
-| 1 m³ | 10,00,000 cm³ |
-| 1 litre | 1000 cm³ |
-| 1 millilitre | 1 cm³ |
-
----
-
-# 6. Quick Revision – Most Important Formulas
-
-| Shape | Area / Volume |
-|---|---|
-| Square | `a²` |
-| Rectangle | `lb` |
-| Triangle | `½bh` |
-| Equilateral triangle | `√3a²/4` |
-| Parallelogram | `bh` |
-| Trapezium | `½(a+b)h` |
-| Rhombus | `½d₁d₂` |
-| Circle | `πr²` |
-| Cube | `a³` |
-| Cuboid | `lbh` |
-| Cylinder | `πr²h` |
-| Cone | `⅓πr²h` |
-| Sphere | `4πr³/3` |
-| Hemisphere | `2πr³/3` |
-| Frustum | `⅓πh(R²+r²+Rr)` |
-
----
-
-# 7. Important Exam Reminders
-
-- Always check whether the question asks for CSA, LSA or TSA.
-- Use the correct units for area and volume.
-- In melting and recasting questions, volume remains constant.
-- In questions involving similar solids, remember the square and cube ratios.
-- For a cone, use slant height for CSA and vertical height for volume.
-- For a hemisphere, remember that TSA includes the base.
-- For a circular path, subtract the smaller circle's area from the larger circle's area.
-- For a combination of solids, exclude the surfaces that become internal after joining.
-
-**End of SSC CGL Mensuration Formula Handbook.**
