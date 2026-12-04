@@ -1,4 +1,3 @@
-
 # ⚡ FAST DIGIT SUM — CASTING OUT NINES
 
 **🎯 Goal:** Reduce numbers to a single digit (**1–9**).
@@ -11,7 +10,7 @@
 | **Pair to 9** | Cross out groups summing **9** | `1,6,2,5,5` → `5+5` | **1** |
 | **Zero-Multiplier** | Anything × DS **9** = **9** | `16 × 81` → DS(`81`) | **9** |
 | **Negative Result** | 🔄 Add **9** if negative | `2-7 = -5` → `-5+9` | **4** |
-| **Mixed Fraction** | `(DS(A) × DS(C)) + DS(B)` | `44 20/29` → `(8×2)+2` | **9** |
+| **Mixed Fraction** | `(DS(A) × DS(C)) + DS(B)` | `44` $\frac{20}{29}$ → `(8×2)+2` | **9** |
 
 ## 2. 🔄 Division "Magic Partners"
 
@@ -27,11 +26,11 @@
 
 ## 3. ⚠️ Limitations & Traps
 
-| Trap / Limitation | What to Do |
-|---|---|
-| Same DS for two numbers (`125`, `152` → **8**) | 🔄 Cannot distinguish; verify exact value |
-| Rounded / Approximate values | ❌ Avoid; use exact calculations |
-| Denominator stays **3, 6, 9** | ❌ Invalid method; calculate directly |
+| Trap / Limitation | Quick Example | What to Do |
+|---|---|---|
+| Same DS for two numbers | `125` and `152` → **8** | 🔄 Cannot distinguish; verify exact value |
+| Rounded / Approximate values | `3.14 ≈ 3` | ❌ Avoid; use exact calculations |
+| Denominator stays **3, 6, 9** | $\frac{1}{3}$ → Bottom DS **3** | ❌ Invalid method; calculate directly |
 
 ---
 
