@@ -456,17 +456,6 @@ If the ratio of corresponding sides is `a:b`:
 - Ratio of areas = `a²:b²`
 - Ratio of volumes = `a³:b³`
 
-## 4.3 Path Around a Rectangle
-
-For a rectangular field with length `l`, breadth `b`, and uniform path width `x`:
-
-**Path outside:**
-
-`Area of path = (l+2x)(b+2x) - lb`
-
-**Path inside:**
-
-`Area of path = lb - (l-2x)(b-2x)`
 
 ## 4.4 Path Around a Circle
 
