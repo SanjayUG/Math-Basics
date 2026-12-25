@@ -1,35 +1,27 @@
-# ✖️ Ratio Cross-Multiplication Trick: Sign Rules
+# ✖️ Ratio Cross-Product Cheat Sheet
 
-A quick revision guide for solving ratio change problems using the cross-product method without making sign errors.
-
----
-
-### 📐 Visual Setup
-
+### 📐 Layout
 $$\begin{aligned}
-\text{Initial Ratio:} \quad & a \quad : \quad b \\
-\text{Final Ratio:} \quad & c \quad : \quad d \\
+a \quad &: \quad b \\
+c \quad &: \quad d \\
 \hline
-\text{Change:} \quad & \pm x \qquad \pm y
+\pm x \quad &\quad \pm y
 \end{aligned}$$
 
-* **Top Cross-Difference (Units):** $\lvert (a \cdot d) - (b \cdot c) \rvert$ *(Always subtract)*
-* **Bottom Cross-Difference (Value):** $\lvert (c \cdot y) - (d \cdot x) \rvert$ *(Depends on signs below)*
+* 🔼 **Top (Units):** $\lvert ad - bc \rvert$ ➖ *(Always Subtract)*
+* 🔽 **Bottom (Value):** $\lvert cy - dx \rvert$ ⚡ *(See Table)*
 
 ---
 
-### 📊 Sign Rules Summary Table
+### 🚦 Sign Rules
 
-| 🚦 Bottom Signs | ⚡ Action on Bottom Products | 🧮 Shortcut Formula | 📝 Quick Example |
+| 🏷️ Signs | ⚡ Action | 🧮 Formula | 💡 Ex. |
 | :--- | :--- | :--- | :--- |
-| **Both Positive** $(+, +)$ | ➖ **Subtract** the two products | $\text{Bigger} - \text{Smaller}$ | $+5, +8 \rightarrow \text{Subtract}$ |
-| **Both Negative** $(-, -)$ | ➖ **Subtract** the two products | $\text{Bigger} - \text{Smaller}$ | $-13, -13 \rightarrow \text{Subtract}$ |
-| **Opposite Signs** $(+, -)$ or $(-, +)$ | ➕ **Add** the two products | $\text{Product}_1 + \text{Product}_2$ | $+6, -10 \rightarrow \text{Add}$ |
+| ➕ ➕ | ➖ **Subtract** | $\text{Big} - \text{Small}$ | $+5, +8$ |
+| ➖ ➖ | ➖ **Subtract** | $\text{Big} - \text{Small}$ | $-13, -13$ |
+| ➕ ➖ | ➕ **Add** | $P_1 + P_2$ | $+6, -10$ |
 
 ---
 
-> [!IMPORTANT]
-> **Golden Rule for Fast Revision:**
-> * **Same Signs** $\rightarrow$ **S**ubtract *(**S**ame = **S**ubtract)*
-> * **Opposite Signs** $\rightarrow$ **A**dd
-> * 
+> [!TIP]
+> 🎯 **Memory Hack:** **S**ame = **S**ubtract ➖ | **O**pposite = **A**dd ➕
