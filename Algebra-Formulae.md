@@ -76,27 +76,6 @@ $$
 \boxed{x^n+\frac1{x^n}=k^n-nk^{n-2}}
 $$
 
-**Note:** This gives the first two terms of the expansion pattern, not the complete identity for all powers. Use the exact recurrence below for higher powers.
-
-### ⭐ Exact General Recurrence Formula
-
-Let:
-
-$$
-S_n=x^n+\frac1{x^n}
-$$
-
-Then:
-
-$$
-\boxed{S_n=kS_{n-1}-S_{n-2}}
-$$
-
-Where:
-
-$$
-S_0=2,\qquad S_1=k
-$$
 
 ### Higher Odd Powers – Split & Subtract
 
@@ -203,8 +182,3 @@ $$
 | $(a+b+c)^2-(a^2+b^2+c^2)$ | $2(ab+bc+ca)$ |
 
 ---
-
-> 🧠 **MEMORY HACK:** Reciprocal Powers:
-> - Given $x+\frac1x=k$
-> - $S_0=2$, $S_1=k$
-> - Next power = $k\times$ Previous power − Previous-to-previous power.
