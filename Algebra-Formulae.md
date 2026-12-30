@@ -20,7 +20,7 @@
 If $a+b+c=0$:
 
 $$
-a^3+b^3+c^3=3abc
+\boxed{a^3+b^3+c^3=3abc}
 $$
 
 ---
@@ -29,7 +29,7 @@ $$
 
 | No. | Formula |
 |---|---|
-| F1 | $a^2+b^2+c^2-ab-bc-ca=\frac{1}{2}[(a-b)^2+(b-c)^2+(c-a)^2]$ |
+| F1 | $a^2+b^2+c^2-ab-bc-ca=\frac12[(a-b)^2+(b-c)^2+(c-a)^2]$ |
 | F2 | $a^3+b^3+c^3-3abc=(a+b+c)[(a+b+c)^2-3(ab+bc+ca)]$ |
 | F3 | $=\frac{a+b+c}{2}[3(a^2+b^2+c^2)-(a+b+c)^2]$ |
 | F4 | $=\frac{a+b+c}{2}[(a-b)^2+(b-c)^2+(c-a)^2]$ |
@@ -37,45 +37,53 @@ $$
 ### More Useful Results
 
 $$
-(a-b)^2+(b-c)^2+(c-a)^2
+\boxed{(a-b)^2+(b-c)^2+(c-a)^2}
 $$
 
 $$
-=3(a^2+b^2+c^2)-(a+b+c)^2
+\boxed{=3(a^2+b^2+c^2)-(a+b+c)^2}
 $$
 
 $$
-a^2+b^2+c^2-ab-bc-ca
+\boxed{a^2+b^2+c^2-ab-bc-ca}
 $$
 
 $$
-=\frac{1}{2}[(a-b)^2+(b-c)^2+(c-a)^2]
+\boxed{=\frac12[(a-b)^2+(b-c)^2+(c-a)^2]}
 $$
 
 ---
 
 ## 3. 🔄 Reciprocal Identities – General Formula
 
-**Let:**
+### Given:
 
 $$
-x+\frac{1}{x}=k
+\boxed{x+\frac1x=k}
 $$
+
+### Important Powers
 
 | Power | Formula |
 |---|---|
-| 1 | $x+\frac{1}{x}=k$ |
-| 2 | $x^2+\frac{1}{x^2}=k^2-2$ |
-| 3 | $x^3+\frac{1}{x^3}=k^3-3k$ |
-| 5 | $x^5+\frac{1}{x^5}=k^5-5k^3+5k$ |
-| 7 | $x^7+\frac{1}{x^7}=k^7-7k^5+14k^3-7k$ |
+| 1 | $x+\frac1x=k$ |
+| 2 | $x^2+\frac1{x^2}=k^2-2$ |
+| 3 | $x^3+\frac1{x^3}=k^3-3k$ |
 
-### ⭐ General Recurrence Formula
+### ⭐ General Pattern (As in Notes)
+
+$$
+\boxed{x^n+\frac1{x^n}=k^n-nk^{n-2}}
+$$
+
+**Note:** This gives the first two terms of the expansion pattern, not the complete identity for all powers. Use the exact recurrence below for higher powers.
+
+### ⭐ Exact General Recurrence Formula
 
 Let:
 
 $$
-S_n=x^n+\frac{1}{x^n}
+S_n=x^n+\frac1{x^n}
 $$
 
 Then:
@@ -87,41 +95,41 @@ $$
 Where:
 
 $$
-S_0=2,\quad S_1=k
+S_0=2,\qquad S_1=k
 $$
 
 ### Higher Odd Powers – Split & Subtract
 
-**For power 5:**
+**Power 5:**
 
 $$
-x^5+\frac{1}{x^5}
-$$
-
-$$
-=\left(x^2+\frac{1}{x^2}\right)
-\left(x^3+\frac{1}{x^3}\right)
--\left(x+\frac{1}{x}\right)
-$$
-
-**For power 7:**
-
-$$
-x^7+\frac{1}{x^7}
+x^5+\frac1{x^5}
 $$
 
 $$
-=\left(x^3+\frac{1}{x^3}\right)
-\left(x^4+\frac{1}{x^4}\right)
--\left(x+\frac{1}{x}\right)
+=\left(x^2+\frac1{x^2}\right)
+\left(x^3+\frac1{x^3}\right)
+-\left(x+\frac1x\right)
 $$
 
-### If $x-\frac{1}{x}=k$
+**Power 7:**
+
+$$
+x^7+\frac1{x^7}
+$$
+
+$$
+=\left(x^3+\frac1{x^3}\right)
+\left(x^4+\frac1{x^4}\right)
+-\left(x+\frac1x\right)
+$$
+
+### If $x-\frac1x=k$
 
 | Power | Formula |
 |---|---|
-| 2 | $x^2+\frac{1}{x^2}=k^2+2$ |
-| 3 | $x^3-\frac{1}{x^3}=k^3+3k$ |
+| 2 | $x^2+\frac1{x^2}=k^2+2$ |
+| 3 | $x^3-\frac1{x^3}=k^3+3k$ |
 
 ---
 
@@ -163,11 +171,11 @@ $$
 ### If Roots Are $\alpha,\beta$
 
 $$
-\alpha+\beta=-\frac{b}{a}
+\alpha+\beta=-\frac ba
 $$
 
 $$
-\alpha\beta=\frac{c}{a}
+\alpha\beta=\frac ca
 $$
 
 $$
@@ -196,6 +204,7 @@ $$
 
 ---
 
-> 🧠 **MEMORY HACK:** Reciprocal Power Recurrence:
->
-> Next Power = $k \times$ Previous Power − Power Before Previous.
+> 🧠 **MEMORY HACK:** Reciprocal Powers:
+> - Given $x+\frac1x=k$
+> - $S_0=2$, $S_1=k$
+> - Next power = $k\times$ Previous power − Previous-to-previous power.
