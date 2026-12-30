@@ -1,83 +1,191 @@
-# Algebra – Most Important Formulae
+# 🔥 ALGEBRA – MOST IMPORTANT FORMULAE
 **SSC CGL Tier 1 & Tier 2**
 
 ## 1. Essential Algebraic Identities
 
 | No. | Formula |
 |---|---|
-| 1 | `(a+b)² = a²+b²+2ab` |
-| 2 | `(a-b)² = a²+b²-2ab` |
-| 3 | `a²-b² = (a-b)(a+b)` |
-| 4 | `(a+b+c)² = a²+b²+c²+2ab+2bc+2ca` |
-| 5 | `(a+b)³ = a³+b³+3ab(a+b)` |
-| 6 | `(a-b)³ = a³-b³-3ab(a-b)` |
-| 7 | `a³+b³ = (a+b)(a²-ab+b²)` |
-| 8 | `a³-b³ = (a-b)(a²+ab+b²)` |
-| 9 | `a³+b³+c³-3abc = (a+b+c)(a²+b²+c²-ab-bc-ca)` |
+| 1️⃣ | \((a+b)^2=a^2+b^2+2ab\) |
+| 2️⃣ | \((a-b)^2=a^2+b^2-2ab\) |
+| 3️⃣ | \(a^2-b^2=(a-b)(a+b)\) |
+| 4️⃣ | \((a+b+c)^2=a^2+b^2+c^2+2ab+2bc+2ca\) |
+| 5️⃣ | \((a+b)^3=a^3+b^3+3ab(a+b)\) |
+| 6️⃣ | \((a-b)^3=a^3-b^3-3ab(a-b)\) |
+| 7️⃣ | \(a^3+b^3=(a+b)(a^2-ab+b^2)\) |
+| 8️⃣ | \(a^3-b^3=(a-b)(a^2+ab+b^2)\) |
+| 9️⃣ | \(a^3+b^3+c^3-3abc=(a+b+c)(a^2+b^2+c^2-ab-bc-ca)\) |
 
-**Special Identity:**
+### ⭐ Special Identity
 
-If `a+b+c = 0`, then:
+If \(a+b+c=0\),
 
-`a³+b³+c³ = 3abc`
+\[
+\boxed{a^3+b^3+c^3=3abc}
+\]
 
+---
 
-## 3. Reciprocal Identities
+## 2. 🔥 Special Three-Variable Identities
 
-If `x + 1/x = a`:
+| No. | Formula |
+|---|---|
+| F1 | \(a^2+b^2+c^2-ab-bc-ca=\frac12[(a-b)^2+(b-c)^2+(c-a)^2]\) |
+| F2 | \(a^3+b^3+c^3-3abc=(a+b+c)[(a+b+c)^2-3(ab+bc+ca)]\) |
+| F3 | \(=\frac{a+b+c}{2}[3(a^2+b^2+c^2)-(a+b+c)^2]\) |
+| F4 | \(=\frac{a+b+c}{2}[(a-b)^2+(b-c)^2+(c-a)^2]\) |
 
-- `x² + 1/x² = a²-2`
-- `x³ + 1/x³ = a³-3a`
-- `x⁴ + 1/x⁴ = a⁴-4a²+2`
+### More Useful Results
 
-If `x - 1/x = a`:
+\[
+(a-b)^2+(b-c)^2+(c-a)^2
+\]
 
-- `x² + 1/x² = a²+2`
-- `x³ - 1/x³ = a³+3a`
-- `x⁴ + 1/x⁴ = a⁴+4a²+2`
+\[
+=3(a^2+b^2+c^2)-(a+b+c)^2
+\]
 
-## 4. Important Factorisation Patterns
+\[
+a^2+b^2+c^2-ab-bc-ca
+\]
 
-- `x²+(a+b)x+ab = (x+a)(x+b)`
-- `x²-(a+b)x+ab = (x-a)(x-b)`
+\[
+=\frac12[(a-b)^2+(b-c)^2+(c-a)^2]
+\]
 
-## 5. Quadratic Equations
+---
 
-**Standard Form:**
+## 3. 🔄 Reciprocal Identities – General Formula
 
-`ax²+bx+c = 0`
+**Let:**
 
-**Roots:**
+\[
+\boxed{x+\frac1x=k}
+\]
 
-`x = [-b ± √(b²-4ac)]/2a`
+| Power | Formula |
+|---|---|
+| 1 | \(x+\frac1x=k\) |
+| 2 | \(x^2+\frac1{x^2}=k^2-2\) |
+| 3 | \(x^3+\frac1{x^3}=k^3-3k\) |
+| 5 | \(x^5+\frac1{x^5}=k^5-5k^3+5k\) |
+| 7 | \(x^7+\frac1{x^7}=k^7-7k^5+14k^3-7k\) |
 
-**Discriminant:**
+### ⭐ General Recurrence Formula
 
-`D = b²-4ac`
+Let
+
+\[
+S_n=x^n+\frac1{x^n}
+\]
+
+Then,
+
+\[
+\boxed{S_n=kS_{n-1}-S_{n-2}}
+\]
+
+Where:
+
+\[
+S_0=2,\qquad S_1=k
+\]
+
+### Higher Odd Powers – Split & Subtract
+
+\[
+\boxed{x^5+\frac1{x^5}
+=\left(x^2+\frac1{x^2}\right)
+\left(x^3+\frac1{x^3}\right)
+-\left(x+\frac1x\right)}
+\]
+
+\[
+\boxed{x^7+\frac1{x^7}
+=\left(x^3+\frac1{x^3}\right)
+\left(x^4+\frac1{x^4}\right)
+-\left(x+\frac1x\right)}
+\]
+
+### If \(x-\frac1x=k\)
+
+\[
+x^2+\frac1{x^2}=k^2+2
+\]
+
+\[
+x^3-\frac1{x^3}=k^3+3k
+\]
+
+---
+
+## 4. ✂️ Important Factorisation Patterns
+
+| Expression | Factorisation |
+|---|---|
+| \(x^2+(a+b)x+ab\) | \((x+a)(x+b)\) |
+| \(x^2-(a+b)x+ab\) | \((x-a)(x-b)\) |
+
+---
+
+## 5. 📐 Quadratic Equations
+
+### Standard Form
+
+\[
+ax^2+bx+c=0
+\]
+
+### Roots
+
+\[
+\boxed{x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}}
+\]
+
+### Discriminant
+
+\[
+D=b^2-4ac
+\]
 
 | Condition | Nature of Roots |
 |---|---|
-| `D > 0` | Distinct real roots |
-| `D = 0` | Equal real roots |
-| `D < 0` | No real roots |
+| \(D>0\) | Distinct real roots |
+| \(D=0\) | Equal real roots |
+| \(D<0\) | No real roots |
 
-If roots are `α` and `β`:
+### If Roots Are \(\alpha,\beta\)
 
-- `α+β = -b/a`
-- `αβ = c/a`
-- `α²+β² = (α+β)²-2αβ`
-- `α³+β³ = (α+β)³-3αβ(α+β)`
+\[
+\alpha+\beta=-\frac ba
+\]
 
-**Equation from roots:**
+\[
+\alpha\beta=\frac ca
+\]
 
-`x²-(α+β)x+αβ = 0`
+\[
+\alpha^2+\beta^2=(\alpha+\beta)^2-2\alpha\beta
+\]
 
-## 6. Must-Remember Shortcuts
+\[
+\alpha^3+\beta^3=(\alpha+\beta)^3-3\alpha\beta(\alpha+\beta)
+\]
+
+### Equation from Roots
+
+\[
+\boxed{x^2-(\alpha+\beta)x+\alpha\beta=0}
+\]
+
+---
+
+## 6. ⚡ Must-Remember Shortcuts
 
 | Expression | Result |
 |---|---|
-| `(a+b)²-(a-b)²` | `4ab` |
-| `(a+b)²+(a-b)²` | `2(a²+b²)` |
-| `(a+b+c)²-(a²+b²+c²)` | `2(ab+bc+ca)` |
+| \((a+b)^2-(a-b)^2\) | \(4ab\) |
+| \((a+b)^2+(a-b)^2\) | \(2(a^2+b^2)\) |
+| \((a+b+c)^2-(a^2+b^2+c^2)\) | \(2(ab+bc+ca)\) |
 
----
+> 🧠 **MEMORY HACK:** Reciprocal Power Recurrence:
+> Next Power = k × Previous Power − Power Before Previous.
