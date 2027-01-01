@@ -15,4 +15,4 @@
   $$R_{\text{eff}} = 2R + \frac{R^2}{100}$$
 
 - **Ratio of $(D_3 : D_2)$ for Direct Rate Extraction:**
-  $$\frac{D_3}{D_2} = 3 + \frac{R}{100} \implies $$
+  $$\frac{D_3}{D_2} = 3 + \frac{R}{100}$$
